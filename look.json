@@ -1,7 +1,64 @@
-{"level": 2, "use": "office", "core": "The 4 important jobs by name, always visible in order 1-4: Tuyển sinh 2027, Hệ thống QLSV, Quy chế, Phân công nhiệm vụ; each opens its own working session", "asked": "", "theme": false, "build": "tasks", "things": ["office binder", "door sign", "folder tab", "admission notice", "student card", "stamped rulebook"],
-"ideas": [
-{"name": "Four door signs", "body": "4 flat solid tiles, blue, teal, violet, red-brown, in a 2x2 grid", "holds": "each tile is one job: icon and full name, a tap opens it", "detail": "no counts, no status that is not known", "own": false, "ground": "#FFFFFF #1D4ED8 #0F766E #6D28D9 #B4234A, dark #111418", "type": "default", "rows": "in large each sign is a full width band with name and newest document", "fit": 5},
-{"name": "Binder spines", "body": "4 upright binder spines side by side on a shelf", "holds": "each spine is one job", "detail": "no rings or paper", "own": false, "ground": "#EAF0F8 #1D4ED8 #0F766E #B4234A, dark #10151D", "type": "default", "rows": "spine with a label at the top", "fit": 3},
-{"name": "Folder tabs", "body": "4 folders stacked, each with its tab showing", "holds": "the tab holds the job name", "detail": "no paper texture", "own": false, "ground": "#0B2A5B #FFFFFF #7CC4FF, dark #071B3B", "type": "rounded", "rows": "tab and strip", "fit": 3},
-{"name": "Plain index", "body": "white card, ink text, one blue for icons", "holds": "4 lines, one for each job", "detail": "no boxes", "own": false, "ground": "#FFFFFF #14181F #1D4ED8, dark #14171C", "type": "default", "rows": "icon, name, caret", "fit": 4, "calm": true}
-]}
+{
+ "level": 2,
+ "use": "office",
+ "core": "The 4 important jobs by name, always visible in order 1-4: Tuyển sinh 2027, Hệ thống QLSV, Quy chế, Phân công nhiệm vụ; each opens its own working session",
+ "asked": "the name TRƯƠNG THẾ QUY in capitals, top center; selectable colors",
+ "theme": false,
+ "build": "tasks",
+ "things": [
+  "office binder",
+  "door sign",
+  "folder tab",
+  "admission notice",
+  "student card",
+  "stamped rulebook"
+ ],
+ "ideas": [
+  {
+   "name": "Four door signs",
+   "body": "4 flat solid tiles, blue, teal, violet, red-brown, in a 2x2 grid",
+   "holds": "each tile is one job: icon and full name, a tap opens it",
+   "detail": "no counts, no status that is not known",
+   "own": false,
+   "ground": "#FFFFFF #1D4ED8 #0F766E #6D28D9 #B4234A, dark #111418",
+   "type": "default",
+   "rows": "in large each sign is a full width band with name and newest document",
+   "fit": 5
+  },
+  {
+   "name": "Binder spines",
+   "body": "4 upright binder spines side by side on a shelf",
+   "holds": "each spine is one job",
+   "detail": "no rings or paper",
+   "own": false,
+   "ground": "#EAF0F8 #1D4ED8 #0F766E #B4234A, dark #10151D",
+   "type": "default",
+   "rows": "spine with a label at the top",
+   "fit": 3
+  },
+  {
+   "name": "Folder tabs",
+   "body": "4 folders stacked, each with its tab showing",
+   "holds": "the tab holds the job name",
+   "detail": "no paper texture",
+   "own": false,
+   "ground": "#0B2A5B #FFFFFF #7CC4FF, dark #071B3B",
+   "type": "rounded",
+   "rows": "tab and strip",
+   "fit": 3
+  },
+  {
+   "name": "Plain index",
+   "body": "white card, ink text, one blue for icons",
+   "holds": "4 lines, one for each job",
+   "detail": "no boxes",
+   "own": false,
+   "ground": "#FFFFFF #14181F #1D4ED8, dark #14171C",
+   "type": "default",
+   "rows": "icon, name, caret",
+   "fit": 4,
+   "calm": true
+  }
+ ],
+ "ownLook": true
+}

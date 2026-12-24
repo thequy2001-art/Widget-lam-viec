@@ -1,1 +1,35 @@
-{"skill": "60bf71a4.fc7aef1f", "harness": "1.1", "name": "Bốn việc quan trọng", "prompt": "Làm widget 4 việc này trên màn hình chính iPhone: 1. Tuyển sinh 2027, 2. Hệ thống QLSV, 3. Quy chế, 4. Phân công nhiệm vụ", "look": {"level": 2, "style": "Four door signs", "idea": "The 4 important jobs, one tap away", "hero": "The 4 job names as equal signs", "archetype": "tiles", "palette": "light orange ground, deeper orange signs, brown ink", "type": "default, 15 and 20 semibold"}, "hosts": [], "location": false, "settings": [], "connector": null, "updates": []}
+{
+ "skill": "e73a1e9e.4e0be260",
+ "harness": "1.1",
+ "name": "Bốn việc quan trọng",
+ "prompt": "Làm widget 4 việc này trên màn hình chính iPhone: 1. Tuyển sinh 2027, 2. Hệ thống QLSV, 3. Quy chế, 4. Phân công nhiệm vụ. Dòng TRƯƠNG THẾ QUY phía trên, ngay giữa. Cho phép thay đổi màu sắc tuỳ chọn, thêm thời tiết, lịch",
+ "look": {
+  "level": 2,
+  "style": "Four door signs",
+  "idea": "The 4 important jobs, one tap away, with today's weather and month",
+  "hero": "The 4 job names as equal signs",
+  "archetype": "tiles",
+  "palette": "light orange ground, deeper orange signs, brown ink; 5 other palettes to choose",
+  "type": "default, 13, 15 and 17"
+ },
+ "hosts": [
+  "api.open-meteo.com",
+  "geocoding-api.open-meteo.com"
+ ],
+ "location": false,
+ "input": true,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
